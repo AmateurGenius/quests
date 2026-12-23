@@ -2,8 +2,8 @@
 
 |              |                                                                    |
 | ------------ | ------------------------------------------------------------------ |
-| **Opens**    | Immediately after this quest is accepted. Proposed first cycle: 2026-12-28 00:00 UTC to 2027-03-28 23:59 UTC. |
-| **Closes**   | No fixed end. Each 90-day cycle closes and a new one opens. The proposed first cycle closes 2027-03-28 23:59 UTC. |
+| **Opens**    | Proposed first cycle: Monday 2026-12-28 00:00 UTC; following cycles open the day after the previous close. |
+| **Closes**   | No final end. Each 90-day cycle closes at 23:59 UTC on its last day and the next opens the next day. Proposed first close: Sunday 2027-03-28 23:59 UTC. |
 | **Reward**   | $250 in USDC per cycle, shared by the three entries members vote highest for. |
 | **Where**    | [dao.intuition.box](https://dao.intuition.box), Quests |
 
@@ -72,13 +72,18 @@ next. The next implementation quest can pick any opened issue, not only a winner
 ## Cycle mechanics
 
 - A cycle is 90 days. Entries are accepted from the start of the cycle until it closes.
-- Voting runs for the final 7 days of the cycle. Members stake on entries; the snapshot
-  is taken at the close block.
+- Each cycle is one quest in the DAO app. Members may stake on entries throughout the
+  cycle; the final 7 days are the voting sprint before the close block, which decides the
+  standings.
 - Delegates follow the same delegation window as the other quests: start + 3 days to
   end - 1 day, once per delegation and per quest, within the cap. The owner can withdraw
   and re-split before the close.
-- The reward is paid in USDC to the wallets that posted entries, as in the other quests.
-  The exact payout timing is confirmed by the DAO team before the cycle starts.
+- Entries stay open to new feedback all cycle, so the quest is a standing listening
+  channel, not a one-week event. Winners are the top three eligible entries at the close
+  snapshot.
+- The reward is paid in USDC to the wallets that posted the winning entries, as in the
+  other quests, proposed within 7 days after the close together with the cycle note. Any
+  different payout timing is announced before the cycle opens.
 
 ## Out of scope
 
@@ -88,6 +93,18 @@ next. The next implementation quest can pick any opened issue, not only a winner
 - Changes to the Intuition protocol itself.
 - The price of TRUST or any token.
 - Proposals about other DAOs.
+
+## Open questions for the team
+
+This brief is written to be accepted or changed in one discussion. The defaults above can
+be settled here:
+
+1. Is a 90-day cycle the right length, or should cycles follow calendar quarters?
+2. Is $250 per cycle the right reward, or should it be a larger rolling pool?
+3. Who curates the cycle note and opens the three issues? Proposed default: the DAO team,
+   or a volunteer named in the cycle note before the cycle opens.
+4. Does the next cycle open automatically the day after the close, as proposed, or wait
+   for a team decision? If paused, the pause is announced before the close.
 
 ## Success for a cycle
 
